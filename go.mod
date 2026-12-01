@@ -10,7 +10,7 @@ require (
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/lib/pq v1.12.3
 	github.com/openai/openai-go v1.12.0
-	github.com/tidwall/gjson v1.20.5
+	github.com/tidwall/gjson v1.20.7
 	golang.org/x/crypto v0.59.0
 )
 
