@@ -11,7 +11,7 @@ require (
 	github.com/lib/pq v1.12.3
 	github.com/openai/openai-go v1.12.0
 	github.com/tidwall/gjson v1.20.5
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
