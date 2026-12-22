@@ -11,7 +11,7 @@ require (
 	github.com/lib/pq v1.12.3
 	github.com/openai/openai-go v1.12.0
 	github.com/tidwall/gjson v1.20.5
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.62.0
 )
 
 require (
@@ -24,6 +24,6 @@ require (
 	github.com/tidwall/pretty v1.3.0 // indirect
 	github.com/tidwall/sjson v1.2.5 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
